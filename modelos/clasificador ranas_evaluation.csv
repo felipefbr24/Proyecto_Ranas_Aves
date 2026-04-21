@@ -1,0 +1,4 @@
+Class,Precision (0.5),Recall (0.5),F1 Score (0.5),Precision (opt),Recall (opt),F1 Score (opt),AUPRC,AUROC,Optimal Threshold,True Positives,False Positives,True Negatives,False Negatives,Samples,Percentage (%)
+OVERALL (Macro-avg),0.9711,0.9932,0.9819,0.9919,0.9877,0.9898,0.9984,0.9990,,,,,,,
+otros_ruidos,0.9950,0.9975,0.9963,0.9950,0.9975,0.9963,0.9997,0.9988,0.50,798,4,177,2,800,81.55
+rana,0.9471,0.9890,0.9676,0.9888,0.9779,0.9833,0.9972,0.9992,0.70,177,2,798,4,181,18.45
